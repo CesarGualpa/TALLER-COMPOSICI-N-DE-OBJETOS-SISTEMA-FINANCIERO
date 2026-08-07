@@ -1,0 +1,7 @@
+/bin/
+/target/
+*.class
+.settings/
+.idea/
+*.iml
+.DS_Store
